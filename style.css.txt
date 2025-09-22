@@ -1,0 +1,49 @@
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f9ff;
+  text-align: center;
+  color: #333;
+}
+
+header {
+  background: #003366;
+  color: white;
+  padding: 1rem;
+}
+
+h1 {
+  margin: 0;
+}
+
+.intro {
+  margin: 2rem 0;
+  font-size: 1.2rem;
+}
+
+.reservation button {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.reservation button:hover {
+  background: #cc0000;
+}
+
+.notice {
+  margin-top: 1rem;
+  color: red;
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 2rem;
+  padding: 1rem;
+  background: #eee;
+}

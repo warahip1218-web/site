@@ -1,0 +1,7 @@
+// 예약하기 버튼 클릭 시 동작
+document.addEventListener("DOMContentLoaded", () => {
+  const btn = document.querySelector("button");
+  btn.addEventListener("click", () => {
+    alert("예약 시스템은 준비 중입니다 😊\n문의전화: 010-7472-1141");
+  });
+});
